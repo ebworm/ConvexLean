@@ -1,0 +1,16 @@
+{
+  "snapshot": "r33",
+  "lean_version": "4.37.0",
+  "lean_commit": "8ace68f13a4e75a6379035dc8cb6366221ca8c1d",
+  "library_modules": 1276,
+  "audited_declarations": 1607,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "acceptance_build": "logs/clean-reproduction-r33/build.log",
+  "acceptance_audit": "logs/clean-reproduction-r33/audit.log",
+  "paper_version": "arXiv:2612.43442v1",
+  "source_manifest": "verification/r33-sources.sha256"
+}

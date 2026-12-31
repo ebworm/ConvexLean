@@ -1,0 +1,2 @@
+# Preserve verified source and evidence bytes across Git checkouts.
+* -text

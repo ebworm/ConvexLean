@@ -1,0 +1,59 @@
+{
+  "snapshot": "r33",
+  "paper_version": "arXiv:2612.43442v1",
+  "library_modules": 1276,
+  "audited_declarations": 1607,
+  "started_utc": "2026-12-31T03:27:28.966322+00:00",
+  "completed_utc": "2026-12-31T04:22:10.841758+00:00",
+  "exit_status": 0,
+  "project_artifacts_reused": 0,
+  "project_olean_artifacts_verified": 1276,
+  "observed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "lean_regression_audited_declarations": 6,
+  "python_regression_cases": 1572,
+  "source_manifest_sha256": "9aa75f5c9dc7003150fd79a807d9448053fd164489f9386907d6348bcb83539a",
+  "lake_manifest_sha256": "346a416a073e7c81045ab692cfa71961b1685a83b261bdd11902926a1918f054",
+  "lean_version": "4.37.0",
+  "lean_commit": "8ace68f13a4e75a6379035dc8cb6366221ca8c1d",
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "build": {
+    "verifier": "scripts/Verify-Release.py",
+    "source_manifest": "verification/r33-sources.sha256",
+    "mode": "clean",
+    "third_party_dependencies": "Compiled libraries at commits pinned by lake-manifest.json."
+  },
+  "logs": {
+    "build.log": {
+      "path": "logs/clean-reproduction-r33/build.log",
+      "sha256": "1c063f95a0a3184dab0ee5447e06258e072339914de2cfd93ed02ec9c11f12ee",
+      "bytes": 219192,
+      "last_modified_utc": "2026-12-31T04:21:37.849762+00:00"
+    },
+    "audit.log": {
+      "path": "logs/clean-reproduction-r33/audit.log",
+      "sha256": "3496a35255d7f11e664b00d98d7a615888c1436e0583b6e3d2c8907d35a28b17",
+      "bytes": 191942,
+      "last_modified_utc": "2026-12-31T04:21:44.499263+00:00"
+    },
+    "lean-regression.log": {
+      "path": "logs/clean-reproduction-r33/lean-regression.log",
+      "sha256": "4ffe229510a23baf0dd31118a5ebf7d57ac42c00ed7d725695e801c105e45e48",
+      "bytes": 778,
+      "last_modified_utc": "2026-12-31T04:22:09.307999+00:00"
+    },
+    "python-regression.log": {
+      "path": "logs/clean-reproduction-r33/python-regression.log",
+      "sha256": "53c3b78ff0e93724e962b510533564da160f822eea1e8608a5d3239ccaaed5a4",
+      "bytes": 226,
+      "last_modified_utc": "2026-12-31T04:22:10.779253+00:00"
+    }
+  }
+}

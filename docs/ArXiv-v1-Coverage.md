@@ -1,0 +1,61 @@
+# ConvexLean 与 arXiv:2612.43442v1 的命题核对
+
+## 结论
+
+当前源码已补齐引理 3.4 的通用离线序列、引理 7.1 的通用链族计时、定理 9.5 的原始坐标入口，以及定理 1.2 和引理 E.1 的端到端空凸整数实现。精确计数的线性位宽与附录 B.2 的空五边形下界有单独定理。本文还逐项核对了论文采用的实现，附录 E 的倍增轮次、§9.3 的完整凸壳与点定位，以及 §9.4 引用的线性可见边报告均有范围说明。
+
+核对以 [arXiv v1](https://arxiv.org/abs/2612.43442v1) 的官方 TeX 和[排版正文](https://arxiv.org/html/2612.43442v1)为准。v1 有 33 条编号定理、引理和推论，另有 2 条编号定义。
+
+R33 的干净复现核验了 1,276 个库模块和 1,607 条公理审计结果。增补声明见源码链接及当前 [Audit.lean](../Audit.lean)。下表以数学 RAM 计费模型为准。指数型精确计数按算术操作计。
+
+## v1 编号条目
+
+| v1 编号 | TeX 标签 | Lean 证据与范围 |
+|---|---|---|
+| 定义 1.1 | `def:problems` | `position_iff_extreme` 连接凸位置与凸包极点，`InEmptyConvexPosition` 采用凸包拓扑内部。普通输入要求点互异，允许共线。 [Spec](../ConvexLean/Spec.lean) · [ProjectionPolygon](../ConvexLean/ProjectionPolygon.lean) |
+| 定理 1.2 | `thm:empty` | `solve_optimal`、`solve_time_space` 验证一般位置下实数 RAM 的最优性、`O(n² log n)` 时间与 `O(n log n)` 工作空间计费。整数入口 `EmptySparseWords.runInteger` 计入整备、批量几何比较、DAG 构造和自然数最长路径。`runInteger_verified` 证明相同输出、最优性和同阶时间界，`runInteger_space_envelope` 与 `integerSpace_steps` 给出工作空间界。 [EmptySparseSpace](../ConvexLean/EmptySparseSpace.lean) · [EmptySparseInteger](../ConvexLean/EmptySparseInteger.lean) · [EmptySparseIntegerWidth](../ConvexLean/EmptySparseIntegerWidth.lean) |
+| 定理 1.3 | `thm:packed` | `run_packed_optimal_time_bits` 涵盖含共线输入的最优性与 `O(n² log² n)` 实数 RAM 界。实际批次状态和解码中间寄存器验证 `O(n² log² n)` 位宽。 [PackedRunWidths](../ConvexLean/PackedRunWidths.lean) · [PackedMeasuredDecoderWidths](../ConvexLean/PackedMeasuredDecoderWidths.lean) |
+| 定理 1.4 | `thm:main` | `words_and_complexity` 涵盖固定坐标多项式次数下的整数分支最优性、`O(n^(7/3) log^(5/3) n)` 操作数与统一对数位宽。整数分支与实数实现有输出等价证明。任意实坐标分支用 `run_optimal` 与 `run_short_steps`。 [OrdinaryCompleteComplexity](../ConvexLean/OrdinaryCompleteComplexity.lean) · [OrdinaryCutSolver](../ConvexLean/OrdinaryCutSolver.lean) · [FastOrdinaryRuntime](../ConvexLean/FastOrdinaryRuntime.lean) |
+| 定理 1.5 | `thm:representation` | 单锚点与全锚点有规范顺序、无歧义的大小上界。长度过滤给出只保留六边形的版本，单锚点可组合已有定理。空与普通六边形各有下界构造，容许同一单词有多条路径。 [EmptySparseUnion](../ConvexLean/EmptySparseUnion.lean) · [OrdinaryUnion](../ConvexLean/OrdinaryUnion.lean) · [PathLengthFilter](../ConvexLean/PathLengthFilter.lean) · [AnchorCrossLower](../ConvexLean/AnchorCrossLower.lean) · [HexagonPadding](../ConvexLean/HexagonPadding.lean) |
+| 引理 2.1 | `lem:projection` | `anchored_convex_ccw_iff_increasing` 与 `emptyAnchoredPolygon_iff_clique` 对应投影后的递增链和地形可见团两项等价。空凸分支使用一般位置。 [ProjectionChain](../ConvexLean/ProjectionChain.lean) · [ProjectionPolygon](../ConvexLean/ProjectionPolygon.lean) |
+| 定义 2.2 | `def:dag` | `LabeledDAG` 的路径、发出单词、表示与无歧义。 [PathRepresentation](../ConvexLean/PathRepresentation.lean) |
+| 引理 2.3 | `lem:splice` | `LabeledDAG.splice` 证明共享节点处交换后缀。 [PathRepresentation](../ConvexLean/PathRepresentation.lean) |
+| 定理 2.4 | `thm:clique` | `run_verified` 涵盖显式 X 图构造，地形分支验证从坐标构造，整数地形给出下界。 [ExplicitClique](../ConvexLean/ExplicitClique.lean) · [TerrainSparse](../ConvexLean/TerrainSparse.lean) · [RaisedInteger](../ConvexLean/RaisedInteger.lean) |
+| 引理 3.1 | `lem:onepath` | `ConnectionLanguage` 和 `Assembly.unambiguous` 给出兼容端口与无歧义性。`family_unambiguous` 实例化到实际切分。 [SparseLanguage](../ConvexLean/SparseLanguage.lean) · [SparseFamilyLanguage](../ConvexLean/SparseFamilyLanguage.lean) |
+| 引理 3.2 | `lem:cuts` | `ExplicitClique.fromFamily` 与 `fromFamily_bounds` 直接接受已有切分数组并验证语言、无歧义、大小和计费。显式图入口 `run_verified` 另外计入从边表准备数组的成本。 [CutArrays](../ConvexLean/CutArrays.lean) · [ExplicitClique](../ConvexLean/ExplicitClique.lean) · [SparseLiveCosts](../ConvexLean/SparseLiveCosts.lean) |
+| 引理 3.3 | `lem:sweepgroups` | `portCodes` 给出完整矩阵下的相同行列，另有连续性、事件次序与实际连接证明。 [CutPortCodes](../ConvexLean/CutPortCodes.lean) · [CutOutputOrder](../ConvexLean/CutOutputOrder.lean) · [CutProgram](../ConvexLean/CutProgram.lean) · [SparseFamilyLanguage](../ConvexLean/SparseFamilyLanguage.lean) |
+| 引理 3.4 | `lem:cliquesweep` | `runSequence` 接受初始为空的 `s` 键数组、至多 `6s` 次任意合法写入与查询。每次操作取得唯一节点，空查询使用孤立输入节点。`runSequence_query_paths` 验证当前区间中的每个输出恰有一路可达，其他输出均不可达。`runSequence_bounds` 以实际占用二进方格数 `Q` 给出 `O(s + Q)` 时间和节点／记录存储界。对零键也定义了常数开销。 [OfflineSequence](../ConvexLean/OfflineSequence.lean) |
+| 引理 3.5 | `lem:cliquesquares` | `cutPlan_occupied` 直接界定实际占用方格数 `Q`，利用左右活动距离与对数计费。 [CutGridCosts](../ConvexLean/CutGridCosts.lean) · [VisibleGroupCosts](../ConvexLean/VisibleGroupCosts.lean) |
+| 引理 3.6 | `lem:amort` | `all_reach_charge` 与 `all_runCut_steps` 验证跨切分的距离摊还和总操作数。 [VisibleReachSum](../ConvexLean/VisibleReachSum.lean) · [CutGridCosts](../ConvexLean/CutGridCosts.lean) |
+| 引理 4.1 | `lem:raybatch` | `runBatch_correct_and_steps` 对适用二进块和有序首次命中证明结果及 `O(m(1 + log(s/m)))` 界。 [RayPreprocess](../ConvexLean/RayPreprocess.lean) |
+| 引理 5.1 | `lem:cubic` | 规范顺序下普通六边形的全锚点立方及固定锚点平方下界有点集构造。 [HexagonLowerBound](../ConvexLean/HexagonLowerBound.lean) · [HexagonPadding](../ConvexLean/HexagonPadding.lean) |
+| 引理 6.1 | `lem:join` | 凸位置分链及严格双链合并。 [Chains](../ConvexLean/Chains.lean) |
+| 引理 6.2 | `lem:support` | 有限斜率间隙避开所有点对斜率，命中的点在标记坐标系中唯一最左。初始标记用原坐标顺序。 [Coordinates](../ConvexLean/Coordinates.lean) · [FiniteMark](../ConvexLean/FiniteMark.lean) |
+| 引理 6.3 | `lem:layer` | `nextLayer_verified` 验证事件树实际扫描返回层最小末斜率、前驱及操作数。 [DriverCorrectness](../ConvexLean/DriverCorrectness.lean) |
+| 引理 6.4 | `lem:replace` | `replace_at_mark` 验证长度、端点和严格转向保持。 [ChainReplacement](../ConvexLean/ChainReplacement.lean) |
+| 引理 7.1 | `lem:hitting` | `ChainFamily.selectFast_paper` 接受任意具有 `m ≥ 1` 条 `h ≥ 3` 边递增链的列表，允许重复链，并使用整个输入的已排序点对斜率。对固定多项式次数的 `m` 给出 `O(mh log n)` 操作数、`O(Φ(w,h) log(2m))` 个有限标记及每条链的内部顶点命中证明。横坐标互异来自约定的剪切坐标。 [GenericChainHitting](../ConvexLean/GenericChainHitting.lean) |
+| 引理 7.2 | `lem:packing` | `packing_ratio_bound` 给出链族装填的带常数界，局部链族与全局斜率间隙间有运输证明。 [PackingPhi](../ConvexLean/PackingPhi.lean) · [LocalPacking](../ConvexLean/LocalPacking.lean) |
+| 引理 8.1 | `lem:turn` | 初始标记与有限标记的一圈扫描有凸多边形方向的可靠性与完备性。 [Turns](../ConvexLean/Turns.lean) · [FiniteSweep](../ConvexLean/FiniteSweep.lean) |
+| 引理 8.2 | `lem:batch` | `runBatch_optimal`、`runBatch_steps_paper` 验证批内最优结果、失败情形和批计费。实际调度的中间状态与解码位宽另有证明。 [PackedRecovery](../ConvexLean/PackedRecovery.lean) · [PackedRunWidths](../ConvexLean/PackedRunWidths.lean) · [PackedMeasuredDecoderWidths](../ConvexLean/PackedMeasuredDecoderWidths.lean) |
+| 引理 8.3 | `lem:dense` | `StartWindows.exists_dense_offset` 给出同一偏移对所有相关尺度的秩跨度上界，`selectStarts_hits` 将其接到实际选点。公理清单已包含此定理。 [StartWindows](../ConvexLean/StartWindows.lean) · [StartSelection](../ConvexLean/StartSelection.lean) |
+| 推论 9.1 | `cor:count` | 精确总数、按大小统计和任意实权最优性与计费。直方图索引零基，索引 `j` 对应大小 `j + 1`。凸位置输入的精确总数具有已验证的 `Θ(n)` 二进制位长。 [EmptySparseApplications](../ConvexLean/EmptySparseApplications.lean) · [EmptyCountBitWidth](../ConvexLean/EmptyCountBitWidth.lean) |
+| 定理 9.2 | `thm:quad` | 按字典序前向点对返回 (t^+,t^-)，并分别计数凸和非凸的空简单四边形。两个接口的 `O(n² log n)` 界都有证明。 [QuadDiagonalTable](../ConvexLean/QuadDiagonalTable.lean) · [QuadSparseMeasured](../ConvexLean/QuadSparseMeasured.lean) |
+| 引理 9.3 | `lem:suffixcounts` | `visibleSuffixCounts_spec` 与 `visibleSuffixCounts_steps` 对应左侧后缀。右侧前缀用已证明的逆序地形等价，可在对照表补上该引用。 [RayHierarchyCosts](../ConvexLean/RayHierarchyCosts.lean) · [QuadRayReverse](../ConvexLean/QuadRayReverse.lean) · [QuadVisibilityRank](../ConvexLean/QuadVisibilityRank.lean) |
+| 定理 9.4 | `thm:area` | 一般位置下精确几何面积最优性、无解分支及不限大小、恰好 `k` 两种操作数界。后端算法的差异见下文。 [AreaSpatialUpperSolve](../ConvexLean/AreaSpatialUpperSolve.lean) · [AreaExhaustive](../ConvexLean/AreaExhaustive.lean) |
+| 定理 9.5 | `thm:vis` | 对一般位置的闭简单多边形，接受任一方向的原始边界坐标，允许原始横坐标相同，并返回原顶点编号。`buildCoordinateVisibilityCliqueDAG_verified`、`countCoordinateVisibilityCliques_verified`、`maximumCoordinateVisibilityClique_verified` 和 `optimizeCoordinateVisibilityClique_verified` 证明无歧义构造、精确计数、最大团与任意实权的最大权非空团，含定向和重编号的 `O(m log n)` 界。 [PolygonCoordinateBoundary](../ConvexLean/PolygonCoordinateBoundary.lean) · [PolygonBoundaryOrientationRun](../ConvexLean/PolygonBoundaryOrientationRun.lean) · [PolygonCoordinateVisibility](../ConvexLean/PolygonCoordinateVisibility.lean) |
+| 引理 B.1 | `lem:terrain-witnesses` | `integer_terrain_witnesses_any_size` 对任意正整数 `n` 给出一般位置整数地形，把最大的二进前缀内的见证嵌入原 `n` 点。见证三元组互异且各为可见团。共享中间顶点的两组见证交换末端时，至少一组严格顺时针。见证数给出 `Ω(n log n)`，有界整数高度给出 `O(log n)` 位宽。 [RaisedTerrainAnySize](../ConvexLean/RaisedTerrainAnySize.lean) · [RaisedInteger](../ConvexLean/RaisedInteger.lean) |
+| 定理 C.1 | `thm:order` | `exists_permutation_hexagon_lower_bound_any_size` 覆盖允许任意输出顺序的普通六边形立方下界。 [HexagonPadding](../ConvexLean/HexagonPadding.lean) |
+| 引理 D.1 | `lem:direct` | `exists_eighth_mark_rpow` 证明 `h/(8n^(1/3))`，推出 v1 的 `h/(9n^(1/3))`。 [PackingPhi](../ConvexLean/PackingPhi.lean) |
+| 引理 E.1 | `lem:words` | 对固定坐标多项式次数，普通短字分支和空凸整数分支都有共同的 `O(log n)` 位宽与常数几何比较成本。空凸分支的 `runInteger_word_envelope` 和 `integerWordExponent_log` 连接实际端到端求解器、比较操作及地址和计费计数器。附录 E 的独立逐轮调度另见下文。 [OrdinaryCompleteComplexity](../ConvexLean/OrdinaryCompleteComplexity.lean) · [EmptySparseWords](../ConvexLean/EmptySparseWords.lean) · [EmptySparseIntegerWidth](../ConvexLean/EmptySparseIntegerWidth.lean) |
+
+## 正文附加结论与算法范围
+
+- §9.1–9.2 的逐点计数、模计数、固定大小剪枝以及按实际空三角形数量 `T` 切换均有证据。切换界使用 `T + 1` 处理小输入。对一般位置的凸位置输入，`exact_count` 将精确总数化为所有至少三点的子集数，`binaryLength_bounds` 给出 `n−2` 到 `n+1` 位的范围，`exists_linear_bit_count` 为每个 `n ≥ 3` 给出整数坐标见证。 [EmptySparseApplications](../ConvexLean/EmptySparseApplications.lean) · [EmptySparseModular](../ConvexLean/EmptySparseModular.lean) · [EmptySparsePrunedSizes](../ConvexLean/EmptySparsePrunedSizes.lean) · [EmptyTriangleMinimumReal](../ConvexLean/EmptyTriangleMinimumReal.lean) · [QuadDiagonalTable](../ConvexLean/QuadDiagonalTable.lean) · [EmptyCountBitWidth](../ConvexLean/EmptyCountBitWidth.lean)
+- §9.3 的 Lean 实现使用三维上凸壳和持久化扫描点定位。对 `a` 条写入和 `b` 条查询，已证明总界 `O((a + b) log(2(a + 1)))`。目录构建为 `O(a log a)`，单次查询为 `O(log a)`。v1 描述的完整三维凸壳、合并共面面片、Kirkpatrick 线性预处理及其符号扰动属于另一条中间算法链。定理 9.4 的总界仍成立于 Lean 实现。 [AreaUpperHullOutput](../ConvexLean/AreaUpperHullOutput.lean) · [AreaSweepLocator](../ConvexLean/AreaSweepLocator.lean) · [AreaSpatialUpperSolve](../ConvexLean/AreaSpatialUpperSolve.lean)
+- §9.4 的 Lean 可见边报告子程序耗时 `O(m log n)`，v1 引用的 Hertel 子程序耗时 `O(m)`。两条实现路径的定理 9.5 总界均为 `O(m log n)`。当前原坐标入口每次调用只需一般位置和边界不自交，定向程序选择原顺序或逆序，绕数构造证明区域边界恰为原输入线段。区域为凸集时，所有顶点子集均为团。独立定理验证此时精确计数为 `2^n`，其二进制长度为 `n+1`。 [PolygonFastBoundaryApplications](../ConvexLean/PolygonFastBoundaryApplications.lean) · [PolygonCoordinateBoundary](../ConvexLean/PolygonCoordinateBoundary.lean) · [PolygonCoordinateVisibility](../ConvexLean/PolygonCoordinateVisibility.lean) · [PolygonVisibilityCountBits](../ConvexLean/PolygonVisibilityCountBits.lean)
+- §9.4 的多边形原区域最大面积与稠密可见图 `Ω(m log n)` 表示下界已有定理。三角剖分与边界顶点为源的欧氏最短路径父树也有独立证明。精确距离接口另计开方，方向谓词的父树接口可按 v1 的基本算术操作表对照。 [PolygonFastBoundaryApplications](../ConvexLean/PolygonFastBoundaryApplications.lean) · [PolygonDenseSimple](../ConvexLean/PolygonDenseSimple.lean) · [PolygonFastBoundaryParentRow](../ConvexLean/PolygonFastBoundaryParentRow.lean)
+- §9.5 的贪心凸覆盖近似因子与总操作数，以及最大包络子族、最远点子集的最优解和见证构造均有证据，包括整数版本的见证位宽。 [ConvexCoverRates](../ConvexLean/ConvexCoverRates.lean) · [ConvexCoverInteger](../ConvexLean/ConvexCoverInteger.lean) · [EnvelopeWindows](../ConvexLean/EnvelopeWindows.lean) · [ExposureWitness](../ConvexLean/ExposureWitness.lean) · [IntegerEnvelopeWitness](../ConvexLean/IntegerEnvelopeWitness.lean) · [IntegerExposureWitness](../ConvexLean/IntegerExposureWitness.lean)
+- 附录 B.2 的空五边形下界已有独立定理。对 `m = 2^H`、`H ≥ 12`，`exists_emptyPentagon_log_lower_bound` 构造恰好 `3m` 个一般位置点，使只表示规范顺序空五边形的 DAG 至少有 `m² H / 5120` 个有标号节点。定理容许同一五边形由多条路径表示。 [AnchorPentagonLower](../ConvexLean/AnchorPentagonLower.lean)
+- 附录 E 对定理 1.4 给出一个调度方案。它从 `h₀ = max(3, ⌈(n b²)^(1/3)⌉)` 起进行倍增轮次，对当前标记逐次测试并以长度 `4h` 为上限，再扩展和选取下一轮标记，直到 `2h ≥ n`。Lean 的主短字实现调用正文的窗口选点流程，已有独立的最优性、渐近时间和寄存器位宽定理。附录 E 的调度流程尚无作为整体的 Lean 同构实现。附录的唯一编号结论为引理 E.1。 [OrdinaryCutSolver](../ConvexLean/OrdinaryCutSolver.lean) · [OrdinaryCompleteComplexity](../ConvexLean/OrdinaryCompleteComplexity.lean) · [arXiv v1 正文与附录](https://arxiv.org/html/2612.43442v1)
+- 复杂度声明使用 `Counted` 的步骤模型。定理 1.2 按每个锚点的分配区域计费，`solve_contains_allocation` 显式限定分配次数与每单元大小。整数分支的几何操作使用整数表达式和有理交叉乘比较，DAG 路径评分使用自然数。实数坐标连接到几何正确性规格。工作空间界也计入整数整备与锚点外部的存储。 [Cost](../ConvexLean/Cost.lean) · [EmptySparseSpace](../ConvexLean/EmptySparseSpace.lean) · [EmptySparseInteger](../ConvexLean/EmptySparseInteger.lean) · [EmptySparseIntegerWidth](../ConvexLean/EmptySparseIntegerWidth.lean)
+- v1 的短字近二次开放问题仍属研究问题。本文所验证的短字结论按定理 1.4 的 `O(n^(7/3) log^(5/3) n)` 界表述。 [arXiv v1 开放问题](https://arxiv.org/html/2612.43442v1)

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this release and the accompanying paper."
+type: software
+title: "ConvexLean: Lean formalization of Finding largest convex and empty convex subsets in near-quadratic time"
+version: "r33-arxiv-v1"
+repository-code: "https://github.com/ebworm/ConvexLean"
+url: "https://github.com/ebworm/ConvexLean/releases/tag/r33-arxiv-v1"
+license: "Apache-2.0"
+authors:
+  - given-names: "Shucheng"
+    family-names: "Chi"
+references:
+  - type: article
+    title: "Finding largest convex and empty convex subsets in near-quadratic time"
+    url: "https://arxiv.org/abs/2612.43442v1"
+    authors:
+      - given-names: "Shucheng"
+        family-names: "Chi"

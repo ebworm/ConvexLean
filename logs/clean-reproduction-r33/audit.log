@@ -1,0 +1,2697 @@
+'ConvexLean.position_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.position_iff_extreme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.shear_leftInverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.shear_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.orient_shear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.orient_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.right_no_feed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.left_no_feed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Scan.meets_better' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Scan.meets_succ' depends on axioms: [propext, Quot.sound]
+'ConvexLean.Scan.untouched' depends on axioms: [propext]
+'ConvexLean.Scan.inPlace_eq_frozen' depends on axioms: [propext, Quot.sound]
+'ConvexLean.Scan.frozen_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Scan.fold_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Scan.run_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Scan.run_walk_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.sheared_x_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.sheared_x_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.position_sheared_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ccw_sheared_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ccw_edge_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ccw_edge_supports_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.position_of_ccw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.position_split_chains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.StrictChains.ccw_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.StrictChains.position_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Directions.nodup_allEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Directions.length_allEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Directions.schedule_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Directions.schedule_walk_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Directions.split_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.sweep_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.sweep_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.sweep_sound_with_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.sweep_complete_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Witness.Trace.parent_earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Witness.score_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Witness.run_path_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Witness.pool_run_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Witness.run_slot_id_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Cost.sort_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Cost.sort_steps_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Cost.cubic_word_bound' depends on axioms: [propext]
+'ConvexLean.CoordinateCost.run_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CoordinateCost.run_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ScheduleCost.prepare_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ScheduleCost.prepare_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.SweepCost.run_reserved_pool_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.SweepCost.scanStarts_steps_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Solve.fromBlocks_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Program.run_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.solve_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.solve_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.midpoint_avoids_slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.framed_x_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Directions.finiteDirection_lt_iff_framed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Directions.finite_selected_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.marked_lower_unique_leftmost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.finiteSweep_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.finiteSweep_complete_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.finiteSweep_complete_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.finiteScan_score_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.finiteScan_polygon_threshold_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Pilot.intervals_card_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Pilot.firstCandidate_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Pilot.interval_separated_of_source_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Pilot.edge_card_le_three_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Projection.mem_interior_triangle_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Projection.visible_iff_emptyTriangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Projection.anchored_convex_ccw_iff_increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Projection.emptyAnchoredPolygon_iff_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Projection.terrainGraph_capped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Projection.empty_subset_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.emptyPosition_sheared_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.generalPosition_sheared_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySolve.interior_hull_empty_of_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySolve.solve_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PathRepresentation.LabeledDAG.splice' depends on axioms: [propext, Quot.sound]
+'ConvexLean.OrderedGraph.localClique_iff_clique' depends on axioms: [propext, Quot.sound]
+'ConvexLean.OrderedGraph.clique_extension' depends on axioms: [propext, Quot.sound]
+'ConvexLean.OrderedGraph.cut_adj_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrderedGraph.first_left_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrderedGraph.last_right_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrderedGraph.same_column_without_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrderedGraph.same_row_without_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CliquePrefix.compatible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CliquePrefix.firstOutput_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CliquePrefix.firstOutput_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CliquePrefix.SuffixList.unique_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CliquePrefix.represents_cliques' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CliquePrefix.unambiguous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DagDP.Indexed.run_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ChainReplacement.layer_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ChainReplacement.reconstruct_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ChainReplacement.replace_at_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.KineticLayer.run_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.MeetingTree.root_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.MeetingTree.rebuild_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.HistoryBound.card_twoCopy_histories' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.two_copy_walk_length_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.two_copy_walk_length_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PackedCounts.pack_length_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PackedCounts.digitsFit_of_walk_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PackedCounts.fieldDivide_nat_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PackedCounts.fieldMiddle_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PackedCounts.realBatchDecode_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PackedCounts.realBatchDecode_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PackedCounts.taggedEdges_twoCopyEvents_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CrossingBound.edge_card_le_support_crossings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CrossingBound.crossing_distinctEnds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CrossingBound.weighted_planar_uniform_of_generalPosition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PathRepresentation.LabeledDAG.contracted_spells_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PathRepresentation.LabeledDAG.unambiguous_of_contracted' depends on axioms: [propext, Quot.sound]
+'ConvexLean.QueryAggregates.join_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.QueryAggregates.OptionalMatches.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.MarkBisection.run_spec_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DagDP.Indexed.mem_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DagDP.Indexed.paths_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DagDP.Indexed.value_eq_path_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DagDP.Indexed.count_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DynamicSweep.positive_layer_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DynamicSweep.nextLayer_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PackedCounts.markedBatchWord_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.RayLayout.prepared_padded_batch_correct_and_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.RayLayout.preparePadded_words_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.RaySearch.firstAcross_eq_firstHit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.RaySearch.Terrain.reverse_visible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PackingAlgebra.cubic_forcing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PackingAlgebra.packing_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PackingAlgebra.direct_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.QueryAggregates.SegmentQueries.interval_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.QueryAggregates.SegmentQueries.interval_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.QueryAggregates.SegmentQueries.writeFresh_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.QueryAggregates.OfflineGaps.refineChild_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.HittingPasses.pass_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.HittingPasses.select_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CrossingBound.common_support_of_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.StartWindows.exists_dense_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.StartWindows.piece_in_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.StartWindows.preserve_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.RayAssembly.assembleLinear_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.RayAssembly.assembleLinear_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.RayHull.computeBridge_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.RayPreprocess.build_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.StartWindows.localPool_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.StartWindows.localPool_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PackedCounts.markedBatchWord_polygon_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PackedCounts.runBatch_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PackedCounts.runBatch_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CrossingBound.charge_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CrossingBound.perturb_generalPosition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CrossingBound.ChainFamily.depth_perturbed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CrossingBound.card_charges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PackedCounts.twoCopy_prefix_registers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PackedCounts.packedBits_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PackedCounts.doubleUntil_peak_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.RayPreprocess.padded_build_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.RayPreprocess.gather_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.RayPreprocess.runBatch_correct_and_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CrossingBound.weighted_crossing_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CrossingBound.ChainFamily.packing_inequalities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CrossingBound.ChainFamily.packing_ratio_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CrossingBound.ChainFamily.exists_eighth_mark_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.StartWindows.preserve_local_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.StartWindows.roundPool_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CrossingBound.ChainFamily.selectFinite_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PackedCounts.runBatch_steps_paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.GeometricWordSize.polynomial_coordinate_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.GeometricWordSize.compareRun_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.GeometricWordSize.compareRun_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PaperRates.dyadic_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PaperRates.short_selection_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PaperRates.packed_selection_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OccupiedCells.cut_total_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrderedGraph.left_group_traces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrderedGraph.right_group_traces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PathRepresentation.Hexagons.tight_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PathRepresentation.Hexagons.determines_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PathRepresentation.Hexagons.splice_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.StartWindows.selectBothRuns_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.StartWindows.selectBothRuns_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.RayTangents.scan_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.RayTangents.scan_steps_amortized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutAmortization.crossing_distance_le_next_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutAmortization.all_cut_distance_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PathRepresentation.Hexagons.permutation_tight_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PathRepresentation.Hexagons.permutation_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.CutSchedule.program_steps_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.program_positions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.OfflineTimeTree.build_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.OfflineTimeTree.build_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.HexagonCoordinates.exists_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.HexagonCoordinates.Model.convex_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.HexagonCoordinates.exists_canonical_hexagon_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.HexagonCoordinates.exists_canonical_labeled_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.DagDP.Indexed.runLongest_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DagDP.Indexed.runLongest_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.StartWindows.startDriver_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Estimate.estimate_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Estimate.estimate_chainBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Estimate.estimate_steps_square_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.StartWindows.window_reference_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ShortMark.run_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ShortMark.run_steps_paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ShortStarts.solve_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ShortStarts.solve_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.IntervalPass.selectIntervals_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.IntervalEndpoints.fastSelect_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.IntervalEndpoints.fastWindowSelector_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.IntervalEndpoints.fastWindowSelector_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryPrecheck.run_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryPrecheck.run_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.StartWindows.startDriver_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ShortStarts.complete_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ShortStarts.complete_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.arrival_equal_same_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.departure_equal_same_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.OfflineTimeTree.runCut_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.QueryAggregates.OfflineGaps.restore_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.QueryAggregates.OfflineGaps.refineListed_contents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.DagDP.Indexed.runLengthsCounted_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyDagSolve.solveAt_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyDagSolve.solve_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyDagSolve.solve_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.StartWindows.mark_list_length_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PackedCounts.PackedStarts.solve_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PackedCounts.PackedStarts.solve_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrderedGraph.total_suffix_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.RaySearch.Terrain.lower_visible_iff_before_higher' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.StartWindows.fastWindowSelector_selectsGlobal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.StartWindows.fastSelectBothRuns_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.StartWindows.fastStartDriver_indirect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.RankInput.Ranked.optimal_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.SlopeTable.run_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.SlopeTable.run_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PackedCounts.PackedStarts.prepared_targets_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PackedCounts.PackedStarts.complete_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.FastOrdinary.run_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.FastOrdinary.run_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.FastOrdinary.run_packed_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.FastOrdinary.run_short_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutDAGAdapter.prepareAnchorDense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.QueryAggregates.OfflineGaps.queryEndpoints_contents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyDagSolve.AnchorDAG.words_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyDagSolve.sizeCountsAt_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyDagSolve.countAnchors_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyDagSolve.weightedAt_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyDagSolve.weightedAt_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.HexagonCoordinates.exists_permutation_hexagon_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.HexagonCoordinates.exists_fixed_anchor_hexagon_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PathRepresentation.SpliceFamily.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DyadicWitnesses.matched_turn_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DyadicWitnesses.exchanged_turn_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.HigherStack.both_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyQuadIncidence.glued_only_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyQuadIncidence.gluing_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.visible_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.optimum_extends_to_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.scan_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyDenseSolve.solveMeasured_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyDenseSolve.solveMeasured_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyDagSolve.polygonSet_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyDagSolve.AnchorDAG.live_prefix_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DyadicCuts.separates_uniquely' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DyadicCuts.total_suffix_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyDagSolve.polygonSets_toFinset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyDagSolve.countPolygons_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DyadicWitnesses.powerPart_at_neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DyadicWitnesses.nearby_slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DyadicWitnesses.visible_to_right_iff_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.QueryAggregates.OfflineGaps.ReturnFrame.of_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.OfflineTimeTree.runCut_replay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.OfflineTimeTree.Replay.query_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.VisibleArrays.liveKeys_eq_suffixKeys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.QueryAggregates.VisibleTotals.read_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.VisibleSweep.visit_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.VisibleSweep.run_steps_occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyDagSolve.weightedSolve_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyDagSolve.weightedScan_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DagDP.Indexed.runIncidences_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DagDP.Indexed.runIncidences_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyDagSolve.incidencePolygons_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.FastOrdinary.short_integer_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.FastOrdinary.short_operation_counter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.VisibleReplay.run_mem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.VisibleReplay.absent_query_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.VisibleGroupCosts.marks_total_modeled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.CutSchedule.VisibleAmortization.cut_extra_marks_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.CutSchedule.runCut_edge_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.query_path_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.last_write_is_departure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.OfflineTimeTree.runCut_record_ids' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DyadicCuts.CutFamily.portCodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DyadicCuts.padded_separates_uniquely' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyDagSolve.countPolygonSizes_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyDagSolve.countSizesFrom_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AnchorArc.intervening_arc_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DyadicWitnesses.correction_sum_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DyadicWitnesses.exchanged_pair_turn_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.FastOrdinary.packed_selected_radix_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.HexagonCoordinates.exists_canonical_labeled_lower_bound_padded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.HexagonCoordinates.exists_permutation_hexagon_lower_bound_any_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.InverseTerrain.empty_remote_polygon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.Extremes.install_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.Hierarchy.build_certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.Hierarchy.build_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.RaySearch.planLists_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.RaySearch.planLists_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.VisibleHierarchy.run_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.VisibleHierarchyCosts.run_steps_modeled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.CutSchedule.VisibleReachSum.run_steps_input_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.VisibleReachSum.all_reach_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.Hierarchy.buildMeasured_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.RaySearch.runCutBatch_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryDAG.contracted_represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryDAG.contracted_unambiguous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyQuadIncidence.convexCycles_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyQuadIncidence.two_convex_add_nonconvex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyQuadIncidence.runFromVisibility_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyQuadIncidence.runFromVisibility_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyQuadIncidence.count_from_visibility_cuts_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyQuadIncidence.assembleVisibilityTables_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.Projection.rankLookup_steps_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.HigherStack.right_scan_contains_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.SparseCutRuns.prepare_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.SparseCutRuns.edge_ports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.SparseCutRuns.global_arcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.SparseCutRuns.allArcs_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.SparseCutRuns.vertexEdges_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DyadicCuts.CutOutputOrder.outCode_consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DyadicCuts.CutOutputOrder.inCode_consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.ChoiceSweep.exact_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.SparseCutChoices.prepared_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.SparseCutChoices.entry_for_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DyadicWitnesses.exists_generalPosition_terrain_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.OrdinaryDAG.contracted_polygon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.RayGroups.table_get' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.RayGroups.groupRows_lookup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.RaySearch.grouped_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.RaySearch.runGroup_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.SparseCutRuns.assemble_advances' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.SparseCutRuns.arc_iff_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PathRepresentation.ArcList.spells_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PathRepresentation.ArcList.indexed_unambiguous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.SparseCutRuns.only_edges_codes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyQuadIncidence.runPreparedQuadCounts_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyQuadIncidence.runPreparedQuadCounts_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyQuadIncidence.count_with_computed_stops_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaEnvelope.symbolic_orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.retained_cell_covers_query' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.RaySearch.runForward_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.SparseEntryTable.lookup_of_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.SparseEntryTable.build_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.SparsePortRepresentatives.choose_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.CutSchedule.SparsePortRepresentatives.source_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.CutSchedule.SparsePortRepresentatives.target_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.CutSchedule.SparseCutRuns.port_paths_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.SparseCutRuns.family_unambiguous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.SparseCutRuns.familyDAG_indexed_language' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.CutSchedule.SparseCutRuns.anchorDAG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBlocks.runWriteKeys_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBlocks.runQueryKeys_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.cell_given_neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.testPlane_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.cutQuery_determinant_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.sortGroups_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DyadicCuts.forwardCut_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DyadicCuts.backwardCut_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.RaySearch.job_allowances' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Projection.prepareRayTerrain_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.Projection.terrainPointTable_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.Hierarchy.flatten_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.Hierarchy.flatten_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaExhaustive.solveDense_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.coplanarQuery_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.coplanarQuery_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.fan_pair_visibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.SparseLiveAssembly.entry_is_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.SparseLiveAssembly.compatible_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.SparseLiveAssembly.anchorDAG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DyadicCuts.crossingArrays_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.RayPreprocess.descend_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryDAG.expanded_polygon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryDAG.expanded_unambiguous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryDAG.expanded_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.CutGridCosts.cutPlan_occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.CutGridCosts.all_cutPlan_occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.CutGridCosts.all_runCut_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.SparseLiveCosts.assemble_steps_input_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.CutSchedule.SparseCutAdjacency.xor_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.SparseCutAdjacency.prepare_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.SparseCutAdjacency.testMeasured_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.DyadicCuts.prepareCrossing_certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DyadicCuts.prepareFlatCrossing_steps_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DyadicCuts.prepareFlatCrossing_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DyadicCuts.visibleSuffixCounts_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DyadicCuts.visibleSuffixCounts_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.TerrainSparse.assemble_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.TerrainSparse.symbolic_footprint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.TerrainSparse.language' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyQuadIncidence.solveRayQuadCounts_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyQuadIncidence.solveRayQuadCounts_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.clique_hull_contained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.clique_hull_convex_position' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DyadicWitnesses.integerInput_generalPosition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DyadicWitnesses.integralHeight_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DyadicWitnesses.integral_terrain_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.forOriginal_unambiguous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.forOriginal_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.solve_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.solve_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.TerrainCutSpace.retained_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.count_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.count_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.histogram_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.histogram_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.optimizeWeight_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.optimizeWeight_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.incidences_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.incidences_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.count_le_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.histogram_le_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.incidences_le_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyQuadIncidence.geometricConvexCycles_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyQuadIncidence.geometricNonconvexCycles_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyQuadIncidence.solveSparseQuadCounts_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyQuadIncidence.solveSparseQuadCounts_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.Prefix.extend_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.Prefix.recover_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.Ports.followWrite_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.Ports.followWrite_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaTraversal.run_steps' depends on axioms: [propext]
+'ConvexLean.AreaBuckets.cutBatches_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonSides.toEmbeddedBoundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.EmbeddedBoundary.radialSafe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.EmbeddedBoundary.fan_pair_visibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.ShearStream.memo_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.prepare_emit_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.prepare_emit_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseSpace.solve_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseSpace.solve_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseSpace.solve_time_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseSpace.solve_contains_allocation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AnchorArc.choose_pentagons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AnchorArc.choose_hexagons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AnchorArc.exists_crossAnchorModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AnchorArc.witnessWord_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AnchorArc.crossAnchor_emissions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AnchorArc.fixedAnchor_emissions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AnchorArc.exists_emptyHexagon_crossAnchor_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AnchorArc.exists_emptyHexagon_fixedAnchor_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AnchorArc.exists_emptyHexagon_lower_bound_padded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AnchorArc.exists_emptyHexagon_lower_bound_any_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PathRepresentation.AnchorUnion.arc_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PathRepresentation.LabeledDAG.exactLength_spells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PathRepresentation.LabeledDAG.exactLength_unambiguous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PathRepresentation.LabeledDAG.exactLength_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryDAG.allAnchors_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryDAG.allAnchors_unambiguous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryDAG.allAnchors_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryDAG.allHexagons_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryDAG.allHexagons_unambiguous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryDAG.allHexagons_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryDAG.oneAnchor_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryDAG.oneAnchor_unambiguous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryDAG.oneAnchor_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.allAnchors_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.allAnchors_unambiguous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.allAnchors_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.allHexagons_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.allHexagons_unambiguous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.allHexagons_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.oneAnchor_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.oneAnchor_unambiguous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.oneAnchor_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.compileLives_write_current' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.compileLives_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.cutBatches_answer_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.cutBatches_answer_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.cutBatches_steps_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.GeometricSupport.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.GeometricSupport.steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.CutPortEncoding.followBucket_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaRecurrence.runLayers_out' depends on axioms: [propext, Quot.sound]
+'ConvexLean.AreaRecurrence.runLayers_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.runAnchor_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.solveAll_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.solveAll_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryWordCoverage.buildBits_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryWordCoverage.buildLoad_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryWordCoverage.runWithIntegerControls_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryWordCoverage.runWithIntegerControls_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.OrdinaryWordCoverage.envelope_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryWordCoverage.actual_stop_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryWordCoverage.actualTrial_last_and_events' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryWordCoverage.actualStage_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryWordCoverage.agenda_mark_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryWordCoverage.windowLayer_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryWordCoverage.geometric_registers_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.integerCoordinates_stream' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.integerCoordinates_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.polynomial_coordinate_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.RayPreprocess.build_directory_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.compare_ready_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.terrain_sort_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.compare_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.source_score_is_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.compact_addresses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.full_solver_counters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.word_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.WedgeSlopes.band_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.WedgeSlopes.band_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.WedgeSlopes.same_band_of_between' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.WedgeSlopes.strict_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.LocalAngle.visible_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.LocalAngle.triangle_directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.LocalAngle.pair_visibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonSides.localAngle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonSides.leftNeighborhood_of_positive_samples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.OrdinaryPairTable.prepare_decodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryPairTable.prepare_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryPairTable.rankWord_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryPairTable.comparePair_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.cutWinners_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.cutWinners_steps_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.evaluateCut_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.replayAreaCut_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.solveFromPlans_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.solveFromPlans_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PathRepresentation.LabeledDAG.withoutDirect_spells' depends on axioms: [propext]
+'ConvexLean.PathRepresentation.LabeledDAG.withoutDirect_unambiguous' does not depend on any axioms
+'ConvexLean.PathRepresentation.LabeledDAG.withDirect_spells' depends on axioms: [propext]
+'ConvexLean.PathRepresentation.LabeledDAG.withDirect_unambiguous' depends on axioms: [propext]
+'ConvexLean.DyadicCuts.ExplicitCrossing.scatter_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DyadicCuts.ExplicitCrossing.prepare_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DyadicCuts.ExplicitCrossing.prepare_steps_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DyadicCuts.ExplicitCrossing.prepare_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.TerrainSparse.Prepared.cliqueGraph_spells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.CutSchedule.TerrainSparse.Prepared.cliqueGraph_unambiguous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.CutSchedule.TerrainSparse.prepare_clique_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.RankedPart.clique_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.FanModel.routed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.FanModel.route_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.FanPrepare.row_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.FanPrepare.prepare_steps_of_covers_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.FanPrepare.rank_sizes_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.FanPrepare.rank_steps_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.cutRead_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.updateLeaf_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.updateCut_prepared_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.terrainPlan_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.solveRecordedTerrain_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.replay_current_latest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DyadicCuts.ExplicitClique.run_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DyadicCuts.ExplicitClique.edge_scan_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.terrainGraphResult_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.partGraphResult_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.partGraphResult_arcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.allCliques_represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.allCliques_unambiguous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.allCliques_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ExposedSubsets.position_of_exposed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ExposedSubsets.run_maximum_exposed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ExposedSubsets.farthestWitness_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ExposedSubsets.interior_farthestCell_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ExposedSubsets.run_maximum_farthest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ExposedSubsets.envelope_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ExposedSubsets.exposed_of_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ExposedSubsets.envelope_of_exposed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ExposedSubsets.run_maximum_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ConvexCover.fastSolve_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ConvexCover.fastSolve_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ConvexCover.fastSolve_packed_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ConvexCover.fastSolve_short_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ConvexCover.compact_integer_registers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ConvexCover.Compact.readsInteger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ConvexCover.solveInteger_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ConvexCover.solveInteger_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ConvexCover.solveInteger_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.VisibilityReports.run_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonSides.card_le_three_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.scored_cut_path_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.replay_scored_cut_argmax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaTraversal.run_score_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.solveRecordedTerrain_certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.terrain_storeMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.terrain_portMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.solveRecordedTerrain_unrestricted_paper_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaRecurrence.solveRecordedTerrain_exact_paper_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaPointLocation.Links.of_cavity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.Hierarchy.locate_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.Hierarchy.locate_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.Hierarchy.words_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.lowDegree_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.Shrinks.depth_31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.RetilingPlan.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.applyCut_optimal_query' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.decodeLeaf_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.finishTerrain_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.terrainPlan_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.applyLeaf_prepared_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.updateLeafLayer_port_unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.updateCutLayer_port_unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.coneGenerated_of_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.sectionPoint_injOn_of_orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.preparePlanar_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareLiftSupport_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.prepareCoplanarWrites_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.queryRadius_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.queryRectangle_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.selectLowDegree_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.SparseCutRuns.arrivalHistory_iff_accepted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaRecurrence.finishTerrain_represented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.cut_live_encoding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.FanPrepare.assembleReported_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.FanPrepare.assembleReported_unambiguous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.FanPrepare.assembleReported_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.FanPrepare.assembleReported_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.FanPrepare.countReported_cliques' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.FanPrepare.optimizeReported_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.FanPrepare.countReported_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.FanPrepare.optimizeReported_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.visibleClique_sheared_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonSides.leftNeighborhood_sheared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonSides.CyclicBoundary.countOriginal_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonSides.CyclicBoundary.count_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.FanPrepare.maximizeContainedArea_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.visible_iff_shortest_hop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.patch_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.journal_entries_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.reports_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.reports_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.change_count_le_visibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.schedule_totalEdits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.schedule_trees_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.rootParents_reversed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.rootParents_intervals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.scheduled_report_of_noncrossing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptySparseMeasured.countMod_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.countMod_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.residue_registers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DagDP.Indexed.runLengthsMod_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.histogramMod_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.histogramMod_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.incidencesMod_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.incidencesMod_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.TrimmedLengths.mark_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.TrimmedLengths.pruned_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyDagSolve.AnchorDAG.prunedActualSubtotal_words' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyDagSolve.countPolygonSizesPruned_subtotal_words' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptySparseMeasured.prunedHistogram_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.prunedHistogram_log_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseMeasured.prunedHistogram_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.FanModel.word_of_visible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.FanModel.visible_of_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.CanonicalVisibilityWord.eq_of_toFinset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.PartGraphResult.count_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.PartGraphResult.best_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonDenseLower.canonical_visibility_edge_log_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonDenseLower.all_rows_of_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonDenseLower.DenseFan.representation_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonDenseLower.star_exterior_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonDenseLower.exists_dense_visibility_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonDenseLower.DenseFan.frontier_eq_outline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonDenseLower.exists_dense_polygon_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.ExposedSubsets.selectedFarthest_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ExposedSubsets.selectedFarthest_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ExposedSubsets.selectedWindows_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ExposedSubsets.selectedWindows_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.classifyPlane_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.replace_radial_ear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.firstEar_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.three_exposed_corners_have_ear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.compileLives_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.Cut.bucket_projected_orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.coneGenerated_of_hull_incident' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.solveRecordedTerrain_unrestricted_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaRecurrence.solveRecordedTerrain_exact_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.point_optimal_paths_no_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.RootPaths.geometrically_noncrossing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.travel_exists_minimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.vertexWalk_of_minimum_travel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.RootPaths.pointOptimal_of_compact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.RootPaths.geometrically_noncrossing_of_compact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.RootPaths.ofConvex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.simple_vertexWalk_of_walk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.exists_simple_shortest_vertexWalk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.vertexWalk_along_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.simple_geodesics_unique_in_polygon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.RootPaths.ofSimplePolygon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.Travel.visible_edge_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.PortalSplit.optimal_into_convex_cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.PortalSplit.ofDualBridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.polygon_locally_preconnected_without_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.PortalSplit.chooseFirstFacePredecessor_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelSequence.append_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelSequence.splitAt_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonWinding.Trace.winding_constant_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonWinding.Trace.winding_zero_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonWinding.Trace.winding_jump' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonWinding.alternating_visible_chords_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.boundary_noncrossing_of_polygon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaPointLocation.interior_below_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.three_strict_supports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.radial_fan_has_ear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.triangle_radial_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.Triangle.replacement_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.triangulateCavity_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.triangulateCavity_output_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.assembleCavities_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.assembleCavities_retiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.radial_input_center_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.wide_sectors_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.radial_fan_ear_of_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.radial_fan_weak_ear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.selectPlanarMesh_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.prepareMeshNeighbors_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.chooseMeshDeletion_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.groupMeshCavities_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.groupMeshCavities_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.groupMeshCavities_unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.same_direction_sides_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.subdivideSide_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.refineTriangle_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.RankedLineSides.prepareSideCuts_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaPointLocation.triangle_across_interior_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.neighboring_open_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.shared_open_sides_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.third_triangle_avoids_shared_open_sides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaPointLocation.readCavitySides_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.walkCavityBoundary_exact' depends on axioms: [propext]
+'ConvexLean.AreaPointLocation.walkCavityBoundary_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.cavity_successors_one_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.scanWeakClip_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.prepareMeshEndpoints_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.prepareMeshEndpoints_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.SweepBand.lower_order_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareSweepBand_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareSweepBand_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareSweepBand_none' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.locateSweepBand_symbolic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.locateSweepBand_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.insertSweepBand_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.insertSweepBand_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.eraseSweepBand_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.eraseSweepBand_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareBandEvents_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.addSweepBands_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.removeSweepBands_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.advanceBandColumn_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.replace_flat_radial_ear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.splitSpans_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.alignTriangle_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.at_most_two_aligned_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.RankedLineSides.split_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.RankedLineSides.elementary_intervals_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaPointLocation.groupSideEndpoints_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.rankEndpointRows_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.HullIncidence.positive_cells_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.envelopeSlabWinner_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareCellBands_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareBandSlab_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareBandSlab_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.interior_cell_disjoint_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareSlabMarks_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareSlabMarks_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaPointLocation.interior_union_list_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.hullEdge_card_le_of_upper_or_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.exposedIncident_upper_or_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.exposedHullEdge_degree_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareHullCellSlabs_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareHullCellSlabs_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareHullCellTriangles_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareHullCells_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareHullCells_separated_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareHullCells_linear_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareFinestAreaMesh_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareIndexedHullMesh_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareFinestAreaMesh_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareProjectionShear_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareProjectionShear_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareCollinearLifts_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.coneGenerated_of_extreme_incident' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.prepareFlatBucket_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.Cut.sorted_group_coordinate_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaEnvelope.prepareAffineLines_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.PreparedAffineLines.slab_winner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.solvePreparedAnchor_ranked_matches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.BoundarySchedule.count_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.BoundarySchedule.report_verified_from_polygon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.BoundaryOrder.ofEnumeration_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.compareAllSnapshots_diffs' depends on axioms: [propext, Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.reportComparedBoundary_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.searchParentRun_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.searchParentRun_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.parentRunLast_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.rootParentRunLast_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.PortalSplit.optimal_subpath_stays_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.PortalSplit.minimum_in_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.PortalSplit.meets_two_in_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.optimal_travel_stays_in_face_corridor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.optimal_travel_of_face_corridor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.CorridorPortal.reverse_hits_exist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.optimal_visible_contacts_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelSequence.pivotRank_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelSequence.pivotRank_steps_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelSequence.fork_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelSequence.fork_child_nodup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelSequence.size_le_of_nodup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.Travel.minimum_subroute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.Travel.interior_contact_visible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.Travel.erase_interior_samples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.CorridorPortal.visible_itinerary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.CorridorPortal.optimal_endpoint_turns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.RootPaths.prefix_at_vertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.RootPaths.branches_are_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelBoundary.cycle_walk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonWinding.Trace.opposite_winding_samples_at_portal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.PortalSplit.far_without_portal_preconnected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonWinding.Trace.predecessor_of_portal_crossing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.RootPaths.predecessor_first_visible_on_arm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelBoundary.trace_edge_provenance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelBoundary.trace_stays_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelBoundary.portal_isolated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelBoundary.predecessor_on_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelBoundary.chosen_predecessor_on_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelSequence.ProjectedArm.orientation_test_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelSequence.ProjectedArm.pivot_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.scanParentRuns_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.scanParentRuns_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.scanParentRuns_departure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.allParentRuns_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.scanAllParentRuns_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.searchSnapshotEvents_diffs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.reportWithRunSearch_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.reportWithRunSearch_polygon_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.countWithRunSearch_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.maximizeAreaWithRunSearch_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaPointLocation.separated_open_sides_parallel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.findSpatialSeed_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.findSpatialSeed_of_nonplanar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareSpatialBridge_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareSpatialBridge_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.spatialBridge_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.spatialBridge_abscissa_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareBridgeInterval_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareBridgeInterval_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareBridgeInterval_upperEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.bridgeIntervals_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareBridgeDirection_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareBridgeDirection_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.outgoingBridge_eventually_supports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.exposedIncident_support_face_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.supportFace_graph_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.supportFace_incident_card_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.upperHullEdge_of_supported_exposedIncident' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaEnvelope.upperSupportFace_graph_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.collectTiedFace_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.collectTiedLifts_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.advanceBoundaryTrace_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.advanceBoundaryTrace_seek_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.bridgeNextEvent_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.advanceBridgeCursor_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.advanceBridgeCursor_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.walkFaceAscending_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.orderTiedFace_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.exposedFace_lowerNeighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.bridgePair_no_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.bridgeEventTotal_edgeBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.bridgeEventTotal_vertexBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.genericSegment_upperNeighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.tetrahedron_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.prepareTetrahedron_incident_exposed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.prepareTetrahedron_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.prepareTetrahedronLiftHull_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareQueryMesh_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.QueryMesh.locator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.FanPrepare.runReportedArea_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.BoundarySchedule.maximizeArea_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.OrdinaryInitialWords.runInteger_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryInitialWords.runInteger_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryInitialWords.runInteger_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryInitialWords.runInteger_paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryInitialWords.runInteger_counter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryInitialWords.runInteger_midpoint_registers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.OrdinaryWordAgenda.window_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.IntervalPass.selectIntervals_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryWordAgenda.CutMark.spells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryWordAgenda.windowCuts_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryWindowWords.runInteger_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryWindowWords.runInteger_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryWindowWords.runInteger_paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryWindowWidths.eventRegisters_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryWindowWidths.gap_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryWindowWidths.lookupRegisters_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryWindowWidths.probe_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryWindowWidths.counter_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryWindowWidths.output_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryMarkedFirstLayer.run_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryMarkedFirstLayer.test_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryMarkedFirstLayer.actualTrial_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryMarkedActivation.prepare_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryMarkedActivation.actualLayer_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryCutTrials.Trial.run_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryCutTrials.scan_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryCutSelection.selectOne_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryCutSolver.runInteger_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryCutSolver.runInteger_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryCutSolver.runInteger_paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryCutSolver.runInteger_counter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryCutSelection.selectBoth_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryActivatedMark.test_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryActivatedTrials.scan_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryDynamicWord.run_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryDynamicWord.actualLayer_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.MeetingTree.combineWith_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.MeetingTree.combineWith_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryWordCache.join_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryWordCache.join_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.BalancedStatus.insertAtWith_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.BalancedStatus.eraseAtWith_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.StatusEvents.insertWithEdits_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.StatusEvents.collideWithEdits_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryEventWidths.signedRegisters_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryEventWidths.statusRegisters_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryEventWidths.signedValueRegisters_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryCompleteComplexity.words_and_complexity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryCompleteComplexity.estimate_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryCompleteComplexity.unifiedBits_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryCompleteComplexity.reservedWords_paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryCompleteComplexity.peak_allocation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryRetainedStorage.local_historySlots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryRetainedStorage.roundPoolRecordWords_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.OrdinaryRetainedStorage.slopeTableWords_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DynamicStorage.liveObjects_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.FastOrdinary.run_packed_optimal_time_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.OrdinaryCompleteComplexity.cutMarkRegisters_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.MonotoneHoleRow.run_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.MonotoneHoleRow.run_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CountingDovetail.finishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CountingDovetail.sound' depends on axioms: [propext]
+'ConvexLean.CountingDovetail.min_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleQueues.report_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleQueues.report_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleQueues.report_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleQueueGeometry.report_anchor_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleQueueGeometry.report_anchor_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleQueues.report_incidence_ids' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleQueues.report_incidence_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleSparseLayer.reported_layer_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleSparseLayer.reported_sized_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleSparseLayer.AnchorInput.runSizes_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleSparseLayer.AnchorInput.runSizes_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleSparseLayer.AnchorInput.runTotal_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleSparseLayer.AnchorInput.runTotal_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleSparseLayer.reported_total_polygonWords' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleSparseLayer.reported_total_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleSparseLayer.reported_row_access' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleSparseLayer.runAllTotals_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleSparseLayer.runAllSizes_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleSparseLayer.runAllTotals_outputSensitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleSparseLayer.runAllSizes_outputSensitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleSparseLayer.all_anchor_triangles_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleSparseLayer.all_anchor_size_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleSparseLayer.quadratic_preprocessing_absorbed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleDualRanks.IntegerData.turn_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleDualRanks.dual_crossing_abscissa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleDualRanks.prepareRow_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleDualRanks.countFromDualRows_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleDualRanks.countFromDualRows_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleDualRanks.countSizesFromDualRows_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleDualRanks.countSizesFromDualRows_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleDualHorizon.suffixContactsBy_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleDualHorizon.initialUpper_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleDualHorizon.initialLower_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleDualSweep.bayStop_fuel_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleHorizonPotential.horizon_update_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleDualBayGeometry.bayStop_upper_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleDualBayGeometry.bayStop_lower_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleDualBayGeometry.Frontier.exchange_chronological' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleDualBayGeometry.Frontier.ready_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleDualBayGeometry.ready_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleDualBayGeometry.emit_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleDualBayGeometry.tick_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleDualBayGeometry.run_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleDualBayGeometry.sweepRows_certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleDualBayGeometry.leftmost_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleDualBayGeometry.sweepRows_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleDualRanks.arrangeLines_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleDualRanks.countTotal_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleDualRanks.countSizes_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleDualRanks.countTotal_rate_after_sweep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleDualRanks.countSizes_rate_after_sweep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleDualSweep.initialCut_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleDualSweep.sweepRows_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleDualRanks.arrangeLines_cubic_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleDualRanks.countTotal_cubic_preprocessing_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleDualRanks.countSizes_cubic_preprocessing_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseWeight.Tree.weight_le_of_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseWeight.clockwise_update_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseIndex.buildIndex_rate' depends on axioms: [propext]
+'ConvexLean.EmptyTriangleClockwiseIndex.descend_fuel_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseIndex.UpperCut.weightPath' depends on axioms: [propext]
+'ConvexLean.EmptyTriangleClockwiseIndex.descend_hit_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseIndex.update_rate_of_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseIndex.Index.child_rewire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseIndex.At.insert_here' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseIndex.At.removeReady' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseIndex.At.edit_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseIndex.At.ready_children' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseIndex.At.descend_ready_certified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseIndex.At.descend_refines_bayStop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseIndex.HitWindow.install' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseIndex.Locate.context' depends on axioms: [propext, Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseIndex.Backlinked.removeReady' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseIndex.Backlinked.edit_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseIndex.Model.insert_upper_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseIndex.buildInitialUpper_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseIndex.Model.ready_branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseIndex.Model.prune_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseIndex.Pruned.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseIndex.buildInitialLower_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseIndex.Model.upper_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseIndex.Model.lower_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseIndex.clockEmit_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseIndex.clockRun_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseIndex.clockRows_refines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseIndex.Pruned.weight_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseIndex.Shifted.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseIndex.clockEmit_charged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseIndex.clockRun_charged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleClockwiseIndex.clockRows_quadratic_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleDualRanks.arrangeClockwise_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleDualRanks.arrangeClockwise_quadratic_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleDualRanks.arrangeClockwise_triangle_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleDualRanks.countTotalClockwise_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleDualRanks.countTotalClockwise_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleDualRanks.countSizesClockwise_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyTriangleDualRanks.countSizesClockwise_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleMinimum.countMinimum_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleMinimum.countMinimum_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleMinimum.histogramMinimum_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleMinimum.histogramMinimum_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleMinimum.integerStretch_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleMinimum.integerStretch_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleMinimum.normalized_x_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleMinimum.normalized_polygons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleMinimum.countInteger_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleMinimum.countInteger_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleMinimum.histogramInteger_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleMinimum.histogramInteger_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.FastOrdinary.run_packed_tested_registers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.FastOrdinary.ranked_packed_tested_decoder_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PackedCounts.arrayBlock_temporaries_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PackedCounts.measuredDecoderArgs_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PackedCounts.divideRun_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.overlaySweepFragments_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.sweepBand_symbolic_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareBandColumns_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareBandColumns_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareBandTape_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.readBandSnapshot_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareSweepDirectory_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareSweepDirectory_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareSweepDirectory_query_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareSweepCells_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareSweepCells_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareUpperSweepCell_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareUpperSweepCell_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareBridgeEvent_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.stepUpperSweep_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.runUpperSweep_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.coneGenerated_upperLocalSites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.upperLocalCell_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareUpperCellSlabs_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareUpperCellTriangles_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.prepareUpperSweepBands_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.prepareUpperSweepBands_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.UpperHullOutput.rectangle_cells_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaBuckets.prepareUpperQueryPlan_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.prepareUpperQueryPlan_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.runUpperQueryBatch_queryOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.runUpperQueryBatch_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.runUpperQueryBatch_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.UpperHullOutput.size_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.Cut.sorted_group_upperBucketSites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareIndexedBridgeEvent_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.traverseIndexedFace_cache' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.coalesceBridgeSegments_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.concatBoundaryRows_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.concatBoundaryRows_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.indexedUpperFiniteEvent_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.upperNegativeSeed_initialInvariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.runIndexedUpperSweep_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.bridgeTiedVolume_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.runIndexedUpperSweep_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareCompleteUpperSweep_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareSingletonBoundary_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.preparePairBoundary_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareBoundaryNeighbors_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.prepareDirectoryHull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.prepareDirectoryRows_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareCompleteChildUpperSweep_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaEnvelope.runUpperMergeTape_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.finishUpperMergedRows_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareDirectoryWitnesses_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareDirectoryWitnesses_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.certifiedDirectoryHull_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.buildOrderedSiteTree_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.buildRecursiveUpperHull_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.UpperHullOutput.extendEnvelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareRetainedRanks_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.compactBoundaryRows_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.compactBoundaryRows_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.compactRetainedWrites_sublist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.compactRetainedWrites_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.prepareCompactedOrderedDirectory_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaEnvelope.installSeamRowPieces_steps' depends on axioms: [propext]
+'ConvexLean.AreaEnvelope.replaySeamRowPieces_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.runRotatedSupport_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.runRotatedSupport_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.cutUpperBatches_answer_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.cutUpperBatches_answer_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.cutUpperWinners_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.cutUpperWinners_steps_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.Cut.replay_upperGroupSites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.replayUpperAreaCut_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.replayUpperAreaCut_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.orderUpperSites_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.orderUpperSites_indexed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.OrderedUpperHullBuilder.toUpperHullBuilder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.testVertexSight_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.chooseFunnelCandidate_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelBoundary.referenceFunnelParent_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.run_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.run_log_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelSequence.projected_arm_support_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonWinding.Trace.segment_inside_of_nonzero_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonWinding.Trace.sight_through_portal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonWinding.left_edge_winding_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelBoundary.left_winding_of_right_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelBoundary.left_arm_turn_nonpositive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelBoundary.reversed_right_arm_turn_nonpositive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonWinding.Trace.supported_chord_visible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonWinding.Trace.reversed_winding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelBoundary.left_arm_actual_tangent_signs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelSequence.stepFromRank_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelSequence.signed_tangent_pivot_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelSequence.masked_tangent_pivot_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonWinding.Trace.reflex_corner_not_strictly_exposed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.buildDirectory_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.conforming_edge_at_most_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.RawTriangles.buildDirectory_lookup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.RawTriangles.conforming_buildLinks_get' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.runFromTriangles_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelBoundary.trace_subset_terminal_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonWinding.Trace.filled_compact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonWinding.Trace.reflex_corner_not_projection_max' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelBoundary.leftCap_filled_geometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelBoundary.explicit_left_arm_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelSequence.leftArmRank_actual_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelSequence.rightArmRank_actual_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.prepareSightTable_charged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.directShortestPathTree_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaBuckets.CertifiedOrderedDirectory.concat_envelope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaBuckets.concatOrderedDirectories_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.rebaseUpperCaps_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.compactUpperCaps_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.compactUpperCaps_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.coalescedBoundaryRows_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.compactBoundaryRows_preserves_coalescing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaEnvelope.compactBoundaryRows_mass_of_coalesced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaEnvelope.activeBoundaryRows_mass_of_coalesced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaBuckets.concatOrderedDirectories_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.replayWrite_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.original_write_in_program' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.replay_padded_write_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.replay_padded_write_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.readRankedUpperCut_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.applyPreparedUpperCut_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.applyPreparedUpperCut_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelSequence.selectTwoArmParent_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelFace.chosen_parent_endpoint_of_tree_portal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelSequence.advanceFunnelFrame_tracks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelSequence.stepFunnelFrame_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelSequence.stepFunnelFrame_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.runFramePlan_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.recordParent_distances' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.chosenVertexParent_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.boundarySeed_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.runFramesFromTriangles_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.buildBoundaryParentTree_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.sharedFramePlan_parents_agree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.RootPaths.anchor_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaRecurrence.updateUpperCut_getD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.solvePreparedUpperAnchor_jobSteps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.solvePreparedUpperAnchor_ranked_matches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaRecurrence.terrain_mass_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.solvePreparedUpperAnchor_terrain_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaRecurrence.ranked_anchor_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.solvePointUpperAnchor_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.solvePointUpperAnchor_paper_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.solveUpperRecordedTerrain_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaEnvelope.findStrictLineOrdinate_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.findUpperEdge_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.findStrictUpperSite_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.directNeighbors_charged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.buildDirectUpperHull_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.prepareDirectUpperHull_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.directUpperQueries_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.visible_ray_has_maximum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.maximal_ray_finishes_on_frontier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.RootPaths.parent_ray_scores_tie' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.RootPaths.parent_window_anchor_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.rayWindowChangeSites_le_visibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.RootPaths.anchors_unique_off_vertex_lines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaEnvelope.boundaryPiece_exact_finitelyExceptional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaEnvelope.boundaryPiece_slice_finitelyExceptional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaEnvelope.boundaryPiece_labels_finitelyExceptional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaEnvelope.OrdinaryBoundaryRow.cover_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.closedUpperBoundaryDirectory_of_ordinary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaEnvelope.assembledUpperRows_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.UpperChildCapTape.rebase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.UpperChildCapTape.compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.indexedParents_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.buildBoundaryIndexedTree_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.RootPaths.boundary_first_hop_change_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.RootPaths.blocker_stays_visible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.RootPaths.child_window_anchors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.RootPaths.invisible_near_child_window_uses_blocker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.RootPaths.visibility_change_is_child_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaEnvelope.assembledUpperRows_inactive_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.sampledClosedRow_directional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.assembledUpperRows_frontier_requested' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaEnvelope.sampledClosedRow_frontier_hints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaEnvelope.prepareBoundedUpperCapTape_isChildTape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaEnvelope.prepareBoundedUpperCapTape_active_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaBuckets.OrderedSweepPair.Run.keep_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.OrderedSweepPair.Run.rows_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.OrderedSweepPair.Run.caps_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.OrderedSweepPair.Run.caps_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.OrderedSweepPair.join_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.spatialUpperHullBuilder_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaBuckets.runSpatialUpperSupport_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.solveSpatialUpperArea_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AreaRecurrence.solveSpatialUpperArea_unrestricted_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaRecurrence.solveSpatialUpperArea_exact_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.boundaryVisibilityEvents_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.rootParents_boundary_change_covered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.raySideIntersection_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.raySideIntersection_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.raySideIntersection_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.boundaryVisibilityEvent_iff_reached_ray_candidate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.vertex_rays_do_not_interpose_near_hit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AreaBuckets.runRotatedSupport_site_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.buildBoundaryIndexedForest_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.reportWithBoundaryTrees_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.prepareBoundaryTreeEntries_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.reportFromBoundaryTriangles_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.reportFromBoundaryTriangles_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.insertRayChild_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.eraseRayChild_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.RootPaths.visible_along_event_free_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.gain_candidate_is_event_at_prefix_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.loss_candidate_is_event_at_prefix_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.FanPrepare.runSpatialReportedArea_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.DirectedSubtreeCover.entryCertified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonSides.CyclicBoundary.leftmost_visible_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.selectCornerDiagonal_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.reached_ray_hit_has_positive_side_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.firstWindowRayHit_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.WindowAgenda.putIndex_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.distinct_outward_hits_share_no_vertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.maximizeSpatialAreaFromReport_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.maximizeSpatialAreaWithRunSearch_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.BoundarySchedule.maximizeSpatialArea_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.maximizeSpatialAreaFromBoundaryTriangles_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.maximizeSpatialAreaFromShearedReport_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.selectPolygonDiagonal_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.splitBoundaryList_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.cutOrderedBoundary_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonLoop.split_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.triangulateLoop_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonLoop.base_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.prepareTriangleArray_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonWinding.Trace.Split.diagonal_regions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonWinding.normalized_diagonal_regions_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.windowVisibilityAfter_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.gainMovingVisibility_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.loseMovingVisibility_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.visible_fan_order_constant_between_events' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonLoop.split_regions_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonLoop.region_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.prepareBoundaryTriangulation_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.preparePolygonTriangulation_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.face_interior_avoids_open_portal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.face_lies_on_one_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.incident_triangles_separated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.RawTriangles.boundary_side_reversed_occurs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.RootPaths.endpoint_visible_iff_live_or_child' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.active_near_outgoing_side_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.reportMovingEndpoint_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.endpointVisibilityScanBudget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.applyMovingWindow_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.RootPaths.first_hop_constant_between_visibility_events' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.sideVisibilityEvents_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.movingFanComparison_inner_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.visible_fan_order_stays_sorted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.loss_pair_adjacent_near_event' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.gainAgendaEntry_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.lossAgendaEntry_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.side_ray_hit_restrict_suffix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.side_ray_hit_extend_suffix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.refreshGainSlot_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.refreshLossSlot_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.first_side_event_has_gain_or_adjacent_loss_candidate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.editVisibleFan_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonWinding.normalized_diagonal_regions_frontier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonWinding.Trace.exterior_preconnected_of_oriented_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.preparePolygonTriangulation_clockwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.LoopRegion.boundary_isCycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.RawTriangles.face_intersection_classify' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.RawTriangles.shared_edge_open_subset_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.RawTriangles.boundary_entry_has_no_neighbor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.RawTriangles.reversed_boundary_entry_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.RawTriangles.dualAdjacent_iff_buildLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.RawTriangles.dual_vertex_star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.RawTriangles.dual_connected_along_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.RawTriangles.shared_label_across_dual_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.RawTriangles.subtree_label_partition_from_cuts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.RawTriangles.labelsOf_univ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.RawTriangles.buildDirectory_left_portal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.RawTriangles.buildDirectory_right_portal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.RawTriangles.polygon_without_boundary_edge_preconnected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.RawTriangles.boundaryFunnelFace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.RawTriangles.link_slots_eq_of_same_neighbor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.RawTriangles.buildDirectory_children_faces_apart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.RawTriangles.buildDirectory_children_avoid_parent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.RawTriangles.shared_edge_crossing_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.RawTriangles.directed_dual_cut_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.DirectedDualCut.far_connected' does not depend on any axioms
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.DirectedDualCut.far_neighbors_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.RawTriangles.internalFunnelFace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.ExposedSubsets.solveIntegerExposed_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ExposedSubsets.integerFarthestPoint_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ExposedSubsets.selectedIntegerFarthest_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ExposedSubsets.selectedIntegerFarthest_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ExposedSubsets.selectedIntegerFarthest_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ExposedSubsets.selectedIntegerFarthest_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ExposedSubsets.IntegerWindow.intersect_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ExposedSubsets.integerWindow_cross_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ExposedSubsets.selectedIntegerWindows_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ExposedSubsets.selectedIntegerWindows_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ExposedSubsets.selectedIntegerWindows_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.ExposedSubsets.selectedIntegerWindows_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CoordinateFastShear.extrema_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CoordinateFastShear.run_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CoordinateFastShear.run_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleMinimum.realComparisons_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleMinimum.countReal_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleMinimum.countReal_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleMinimum.histogramReal_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyTriangleMinimum.histogramReal_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.MeshTraversalCuts.face_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.MeshTraversalCuts.boundary_entry_certified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.mesh_boundary_entry_certified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.buildPolygonMeshShortestPathTree_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.visibleEdges_sheared_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.reportFromPolygonMesh_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.reportFromPolygonBoundary_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.maximizeSpatialAreaFromPolygonBoundary_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyQuadIncidence.trianglesFromRows_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyQuadIncidence.trianglePartnerTable_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyQuadIncidence.countMinimumQuad_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyQuadIncidence.countMinimumQuad_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyQuadIncidence.countMinimumQuad_registers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyQuadIncidence.solveDiagonalTable_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyQuadIncidence.solveDiagonalTable_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.monotoneVertexKind_signature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.prepareMonotoneEvents_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.lowerActive_cross_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.lowerHeight_order_through_slab' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.findBelow_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.sweepVertex_status' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.prepareMonotoneDiagonals_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.movingStartFromParentRow_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.movingStartFromExactRoot_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.prepareMovingSide_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.rebaseMovingTargets_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.outgoing_vertex_parents_agree_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.future_gain_entry_persists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.future_loss_entry_persists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.movingFanComparisonBefore_inner_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.visibleSuccessor_after_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.visibleSuccessor_after_erase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.side_agenda_selects_first_actual_event' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.applyMovingWindow_other_bucket' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.applySideWindowEvent_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.applySideWindowEvent_agenda_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.takeSideWindowBatch_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.scanMovingSide_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.applySideWindowList_steps_of_local_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.metricInput_horizontal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.euclideanDistance_similarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.prepareMetricInput_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.LoopRegion.similar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.rootParents_similarity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.buildMetricMeshShortestPathTree_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.buildMetricBoundaryShortestPathTree_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.prepareMonotoneDiagonals_card_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.query_event_down_inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.query_event_findBelow_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.side_agenda_slot_represents_first_event' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.side_agenda_slot_represents_actual_first_event' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.side_agenda_slot_is_actual_until_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.prepareMonotoneDiagonals_endpoints_forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.helperBand_of_consecutive_sides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.interior_band_event_is_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.findBelow_of_previous_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.upper_finish_has_no_gap_below' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneTriangulation.run_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneTriangulation.triangulatePieces_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneTriangulation.prepareIndexedMesh_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.RawTriangles.faces_eq_polygon_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneTriangulation.prepareLoopMesh_exact_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.HalfEdge.faceNext_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.HalfEdge.faceNext_local_rotation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.HalfEdge.faceNext_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.prepared_moving_side_has_semantic_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.takeSideWindowBatch_realizes_first_events' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.RealizedSideWindow.disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.side_agenda_locates_first_batch_slot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.takeSideWindowBatch_captured_from_slot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.takeSideWindowBatch_advances' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.applySideWindowEvent_repairs_matching_slots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.realized_batch_has_semantic_after' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.applySideWindowBatch_verified_replay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.applyFirstWindowBatch_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.scanMovingSide_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.runMovingSide_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.moving_side_endpoint_semantics' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.continueMovingBoundary_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.reportMovingBoundaryFromParentRow_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.polygonSideEventIndex_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.endpointVisibleCount_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.reportMovingWholeBoundary_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.reportMovingWholeVisibility_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.HalfEdge.extractFaceCycles_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.HalfEdge.extractFaceCycles_planar_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.HalfEdge.extracted_face_cycles_are_closed_walks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.HalfEdge.faceNext_of_local_polygon_sector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.HalfEdge.faceNext_of_exterior_sector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.ascending_side_has_upper_mate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.HelperChord.disjoint_of_distinct_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.helper_vertex_in_next_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.split_vertex_subdivides_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.merge_vertex_joins_bands' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.start_vertex_opens_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.prepareMonotonePiece_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.BandSlab.exists_for_active_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.BandSlab.query_vertex_below_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.BandSlab.query_upper_ends_of_not_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.query_event_has_previous_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.HalfEdge.cyclicBetween_iff_strictCorner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.HalfEdge.extracted_cycles_match_certified_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.HalfEdge.extracted_cycle_rotation_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.HalfEdge.extracted_cycles_identify_subdivision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.reportSparseFromPolygonMesh_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.reportSparseFromPolygonBoundary_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.maximizeSparseSpatialAreaFromPolygonBoundary_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.reportSparseFromMonotonePieces_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.reportSparseFromOriginalMonotonePieces_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.maximizeSparseSpatialAreaFromMonotonePieces_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.BandSlab.findBelow_at_wall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.BandSlab.split_event' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.BandSlab.merge_event' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.BandSlab.unchanged_of_not_queried' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.sweepVertex_helpers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.sweepVertex_diagonals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.ActiveHelperGeometry.advance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.ActiveHelperGeometry.emission' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.SweepChordTrail.add_batch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.prepareMonotoneDiagonals_geometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.sweepVertex_pending_merge_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.sweepVertices_pending_merge_emitted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.prepareMonotoneDiagonals_completes_split_merge_geometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneTriangulation.run_liftLabels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.HalfEdge.subdivision_child_has_no_split_merge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonSubdivision.face_of_strict_disjoint_chord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonSubdivision.Face.cut_strict_chord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonSubdivision.Certificate.insert_chord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonSubdivision.certify_noncrossing_subdivision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonLoop.triangulateMonotone_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.prepareLocalMonotoneMesh_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.LocalMonotonePartition.of_closed_cell_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.LoopRegion.eventKind_alongCyclicEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.HalfEdge.extracted_row_local_monotone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.HalfEdge.interiorFaceRows_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.HalfEdge.prepareSubdivisionLoops_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.HalfEdge.triangulateMonotoneSubdivision_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.reportSparseFromMonotoneSubdivision_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.reportSparseFromOriginalSubdivision_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.maximizeSparseSpatialAreaFromSubdivision_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.subdivision_edge_count_le_visible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.maximizeSparseSpatialAreaFromSubdivision_visible_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.LoopRegion.withLabelCycle_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.HalfEdge.assembleMonotoneEdges_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.HalfEdge.assembleMonotoneEdges_unique_dart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.HalfEdge.preparedMonotoneCuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.HalfEdge.assembleSweptHalfEdgeGraph_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.HalfEdge.has_dart_iff_edge_between' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.HalfEdge.InteriorBoundary.mem_ofFace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.HalfEdge.ExteriorBoundary.mem_ofLoopRegion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.HalfEdge.EdgeGeometry.dart_avoids_face' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.HalfEdge.MonotoneSubdivision.ofGeometric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.preparedAutomaticReport_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.reportSparseRawFromSetup_linearithmic_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.maximizeSparseRawSpatialAreaFromSetup_linearithmic_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.sweptSubdivisionSetup_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.sweptSubdivisionSetup_edgeCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.triangulateRawFromSetup_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.buildMetricRawTreeFromSetup_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.prepareFastPolygonTriangulation_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.buildFastMetricBoundaryShortestPathTree_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.reportFastVisibilityFromPolygonBoundary_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.reportFastVisibilityFromPolygonBoundary_pair_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.maximizeFastSpatialAreaFromPolygonBoundary_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.buildFastVisibilityCliqueDAG_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.countFastVisibilityCliques_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.optimizeFastVisibilityClique_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.maximumFastVisibilityClique_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.HalfEdge.prepareSubdivisionLoopsAt_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.HalfEdge.triangulateMonotoneSubdivisionAt_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.HalfEdge.triangulateMonotoneSubdivisionAt_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.simple_locally_taut_walks_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.RootPaths.append_path_of_no_shortcut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.append_path_of_chosen_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.crossesOpenQuadrant_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.turnBlocksShortcutTest_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.turnBlocksShortcut_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelSequence.selectTautFrameParent_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelTraversal.runParentFramePlan_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.buildPolygonMeshParentRow_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.buildEuclideanMeshParentRow_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.buildFastEuclideanBoundaryParentRow_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.HalfEdge.prepareSubdivisionLoopsAt_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.FunnelSequence.line_side_peak_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.raySideIntersection_exists_iff_slopes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.firstSectorRayHit_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.firstSectorRayHit_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.MonotoneStatus.prepareMonotonePiece_steps_of_some' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ConvexLean.solve_verified {n : ℕ} (P : ConvexLean.Input n) :
+  ConvexLean.Optimal P (ConvexLean.solve P) ∧ (ConvexLean.Program.run P).steps ≤ 1056 * (n + 1) ^ 3
+ConvexLean.finiteScan_polygon_threshold_iff {n : ℕ} (P : ConvexLean.Input n) (t : ℝ)
+  (hx : Function.Injective fun i => (P.pt i).1) (ht : ∀ (i j : Fin n), i ≠ j → ConvexLean.slope (P.pt i) (P.pt j) ≠ t)
+  (p : Fin n) (k : ℕ) (hk : 3 ≤ k) :
+  ConvexLean.Scan.Meets (ConvexLean.Scan.run p (ConvexLean.Directions.schedule (ConvexLean.framed P t)) p) k ↔
+    ∃ s,
+      ConvexLean.InConvexPosition (ConvexLean.pts P s) ∧
+        k ≤ s.card ∧ p ∈ s ∧ ∀ z ∈ s, z ≠ p → ((ConvexLean.framed P t).pt p).1 < ((ConvexLean.framed P t).pt z).1
+ConvexLean.Pilot.edge_card_le_three_mul {n : ℕ} (P : ConvexLean.Input n) (E : Finset (Fin n × Fin n))
+  (hx : Function.Injective fun i => (P.pt i).1) (hRight : ∀ e ∈ E, (P.pt e.1).1 < (P.pt e.2).1)
+  (hE : ConvexLean.Pilot.NoCrossing P E) : E.card ≤ 3 * n
+#[(1, 3), (1, 3), (2, 1), (2, 1)]
+[(0, 2), (1, 2)]
+'ConvexLean.CutSchedule.OfflineTimeTree.runSequence_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.OfflineTimeTree.runSequence_query_paths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.CutSchedule.OfflineTimeTree.runSequence_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CutSchedule.OfflineTimeTree.runSequence_workspace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.CrossingBound.ChainFamily.selectFast_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.CrossingBound.ChainFamily.selectFast_paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.PolygonVisibility.PolygonWinding.VertexCycle.orient_either' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.simpleCoordinateBoundary_loopRegion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.coordinatePolygonRegion_frontier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.coordinateBoundaryOrder_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.buildCoordinateVisibilityCliqueDAG_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.countCoordinateVisibilityCliques_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.optimizeCoordinateVisibilityClique_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.maximumCoordinateVisibilityClique_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.countCoordinateVisibilityCliques_convex_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.PolygonVisibility.ParentJournal.countCoordinateVisibilityCliques_convex_bits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptyCountBitWidth.subsets_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyCountBitWidth.actualPolygons_convexPosition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyCountBitWidth.exact_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyCountBitWidth.count_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyCountBitWidth.binaryLength_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyCountBitWidth.parabola_generalPosition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyCountBitWidth.parabola_convexPosition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptyCountBitWidth.exists_linear_bit_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DagDP.Indexed.runNatLongest_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseNatDP.solve_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.sortTerrainWord_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.prepareSizedWordTerrain_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.prepareSizedWordTerrain_realizes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptySparseWords.prepareSizedWordTerrain_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.bridgeWord_refines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.bridgeWord_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.planListsWord_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.assembleWordRows_refines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.assembleWordRows_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.prepareWordDirectory_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.prepareWordDirectory_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.pickWordDirectories_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.queryWord_refines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.batchWord_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.batchWord_steps_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.runForwardWord_refines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.crossingArraysWord_refines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.prepareFlatWordCrossing_refines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWordFinish.prepareFromTerrain_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWordFinish.prepareFromTerrain_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWordFinish.solveWithProvider_space_envelope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.EmptySparseWords.prepareIntegerAnchor_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.runInteger_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.runInteger_space_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.integerWordExponent_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.runInteger_word_counters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.EmptySparseWords.runInteger_word_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.AnchorArc.exists_emptyPentagon_crossAnchor_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexLean.AnchorArc.exists_emptyPentagon_log_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexLean.DyadicWitnesses.integer_terrain_witnesses_any_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,13 @@
+/.local/
+/.lake/
+/release/
+*.olean
+*.olean.*
+*.ilean
+*.trace
+__pycache__/
+*.pyc
+*.log
+!/logs/clean-reproduction-r33/*.log
+*.zip
+*.zip.sha256
